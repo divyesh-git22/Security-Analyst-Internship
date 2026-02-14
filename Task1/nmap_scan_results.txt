@@ -1,0 +1,9 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-02-14 09:47 UTC
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000050s latency).
+Not shown: 998 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+80/tcp   open  http
+3306/tcp open  mysql
+
+Nmap done: 1 IP address (1 host up) scanned in 0.03 seconds
